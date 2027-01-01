@@ -4,6 +4,17 @@ A demo of a modular HRIS for Indonesian companies. Switch any of the 15 modules 
 
 It is a static page: no build step, no server and no account. All companies and people are made up.
 
+**[Open the live demo](https://hris-sample-omega.vercel.app)**
+
+## Guide
+
+How the whole thing works, in 10 illustrated pages, with a ten-minute tour to follow along:
+
+- [English guide (PDF)](docs/Sisip-HR-guide-en.pdf)
+- [Panduan Bahasa Indonesia (PDF)](docs/Sisip-HR-panduan-id.pdf)
+
+[![Three pages from the guide](docs/preview.jpg)](docs/Sisip-HR-guide-en.pdf)
+
 ## Run it
 
 Open `index.html` in a browser, or serve the folder:
@@ -41,4 +52,5 @@ To put it online with GitHub Pages, go to Settings, Pages, and deploy from the `
 | --- | --- |
 | `index.html` | The whole app: markup, styles and script |
 | `fflate.js` | [fflate](https://github.com/101arrowz/fflate) 0.8.2, for reading and writing `.xlsx` and `.zip` files (MIT, see `licenses/fflate.txt`) |
+| `docs/` | The guide, in English and Indonesian |
 | `faces/` | AI-generated portraits from [faker-js/assets-person-portrait](https://github.com/faker-js/assets-person-portrait) (CC0) |
